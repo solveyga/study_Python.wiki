@@ -1,4 +1,4 @@
-Код в репозитории:
+Код в репозитории:  [14_longest_common_prefix.py](https://github.com/solveyga/study_Python/blob/main/byLeetCode/14_longest_common_prefix.py)
 
 ### Разбор
 **Признаки задачи:**
