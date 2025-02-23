@@ -6,7 +6,10 @@
 
  # Группировка и разбор задач
 
-- [2235_add_two_integers.py](https://github.com/solveyga/study_Python/wiki/2235-add-two-integers)
+* [2235 add two integers](https://github.com/solveyga/study_Python/wiki/2235-add-two-integers)
 
 ## Словарь
-- [13-romano-to-integer.py](https://github.com/solveyga/study_Python/wiki/13-romano-to-integer)
+* [13 romano to integer](https://github.com/solveyga/study_Python/wiki/13-romano-to-integer)
+
+## Строки
+* [14 longest common prefix](https://github.com/solveyga/study_Python/wiki/14-longest-common-prefix)
