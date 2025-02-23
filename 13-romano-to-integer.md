@@ -1,7 +1,7 @@
 Код в репозитории: [13_romano_to_integer.py](https://github.com/solveyga/study_Python/blob/main/byLeetCode/13_romano_to_integer.py)
 [Задача на LeetCode](https://leetcode.com/problems/roman-to-integer/description/). 
 
-#### Разбор:
+### Разбор:
 
 **Признаки задачи:**
 - Соответствие символов и значений → словарь
