@@ -1,5 +1,7 @@
 Код в репозитории:  [14_longest_common_prefix.py](https://github.com/solveyga/study_Python/blob/main/byLeetCode/14_longest_common_prefix.py)
 
+[Задача на LeetCode](https://leetcode.com/problems/longest-common-prefix/description/).
+
 ### Разбор
 **Признаки задачи:**
 * Массив строк → работа со строками
