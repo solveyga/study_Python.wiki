@@ -1,0 +1,1 @@
+Код в репозитории: [9_palindrome_number.py](https://github.com/solveyga/study_Python/blob/main/byLeetCode/9_palindrome_number.py)
