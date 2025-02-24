@@ -4,13 +4,15 @@
 
 Каждая задача сопровождается разбором: признаки выбора структуры данных и алгоритма, а также оценка сложности O()
 
- # Группировка и разбор задач
+ ## Группировка и разбор задач
 
+### Число
 * [2235 add two integers](https://github.com/solveyga/study_Python/wiki/2235-add-two-integers)
+* [9 palindrome number](https://github.com/solveyga/study_Python/wiki/9-palindrome-number)
 
-## Словарь
+### Словарь
 * [1 two sum](https://github.com/solveyga/study_Python/wiki/1-two-sum)
 * [13 romano to integer](https://github.com/solveyga/study_Python/wiki/13-romano-to-integer)
 
-## Строки
+### Строки
 * [14 longest common prefix](https://github.com/solveyga/study_Python/wiki/14-longest-common-prefix)
