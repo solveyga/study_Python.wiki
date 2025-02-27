@@ -16,3 +16,6 @@
 
 ### Строки
 * [14 longest common prefix](https://github.com/solveyga/study_Python/wiki/14-longest-common-prefix)
+
+### Списки
+* [20-valid-parentheses](https://github.com/solveyga/study_Python/wiki/20-valid-parentheses)
