@@ -27,3 +27,4 @@
 * [20-valid-parentheses](https://github.com/solveyga/study_Python/wiki/20-valid-parentheses)
 * [1480_running_sum_of_1d_array.py](https://github.com/solveyga/study_Python/blob/main/byLeetCode/1480_running_sum_of_1d_array.py)
 * [1672_richest_customer_wealth.py](https://github.com/solveyga/study_Python/blob/main/byLeetCode/1672_richest_customer_wealth.py)
+* [26_remove_duplicates_from_sorted_array.py](https://github.com/solveyga/study_Python/blob/main/byLeetCode/26_remove_duplicates_from_sorted_array.py)
