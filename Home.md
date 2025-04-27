@@ -29,3 +29,4 @@
 * [1672_richest_customer_wealth.py](https://github.com/solveyga/study_Python/blob/main/byLeetCode/1672_richest_customer_wealth.py)
 * [26_remove_duplicates_from_sorted_array.py](https://github.com/solveyga/study_Python/blob/main/byLeetCode/26_remove_duplicates_from_sorted_array.py)
 * [35 search insert position](https://github.com/solveyga/study_Python/wiki/35-search-insert-position)
+* [66 plus one](https://github.com/solveyga/study_Python/wiki/66-plus-one)
