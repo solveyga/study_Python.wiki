@@ -10,6 +10,7 @@
 * [2235 add two integers](https://github.com/solveyga/study_Python/wiki/2235-add-two-integers)
 * [9 palindrome number](https://github.com/solveyga/study_Python/wiki/9-palindrome-number)
 * [1342_number-of_steps_to_reduce_a_number_to_zero.py](https://github.com/solveyga/study_Python/blob/main/byLeetCode/1342_number-of_steps_to_reduce_a_number_to_zero.py)
+* [69 sqrt(x)](https://github.com/solveyga/study_Python/wiki/69-sqrt(x))
 
 ### Словарь
 * [1 two sum](https://github.com/solveyga/study_Python/wiki/1-two-sum)
